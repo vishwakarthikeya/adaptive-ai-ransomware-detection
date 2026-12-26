@@ -1,0 +1,188 @@
+2026-12-26 18:16:34 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:16:34 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:16:34 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:16:34 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:16:34 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:16:34 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:16:34 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:18:19 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:18:19 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:18 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:18 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:18 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:22:19 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:19 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:19 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:22:19 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:19 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:19 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:22:20 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:20 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:20 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:22:21 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:21 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:21 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:22:21 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:21 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:21 | WARNING  | ransomware_detection | AppException on /api/v1/events: Invalid file_path: path traversal is not allowed. (INVALID_PATH)
+2026-12-26 18:22:21 | WARNING  | ransomware_detection | AppException on /api/v1/incidents/99999: Incident 99999 not found. (INCIDENT_NOT_FOUND)
+2026-12-26 18:22:21 | WARNING  | ransomware_detection | AppException on /api/v1/alerts/99999/acknowledge: Alert 99999 not found. (ALERT_NOT_FOUND)
+2026-12-26 18:22:21 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:22:21 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:21 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:21 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:21 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:22:21 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:21 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:22:21 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:22:48 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:22:49 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:35 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:35 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:35 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:36 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:36 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:36 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:36 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:36 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:37 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:37 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:37 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:37 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:37 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:37 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:38 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:38 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:38 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:38 | WARNING  | ransomware_detection | AppException on /api/v1/events: Invalid file_path: path traversal is not allowed. (INVALID_PATH)
+2026-12-26 18:33:38 | WARNING  | ransomware_detection | AppException on /api/v1/incidents/99999: Incident 99999 not found. (INCIDENT_NOT_FOUND)
+2026-12-26 18:33:38 | WARNING  | ransomware_detection | AppException on /api/v1/alerts/99999/acknowledge: Alert 99999 not found. (ALERT_NOT_FOUND)
+2026-12-26 18:33:38 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:38 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:38 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:38 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:38 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:38 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:38 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:38 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:38 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_startup_shutdo0
+2026-12-26 18:33:39 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:33:39 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_missing_direct0
+2026-12-26 18:33:41 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:33:41 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:41 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:41 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_watchdog_detects_create_m0
+2026-12-26 18:33:43 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:33:43 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:33:43 | WARNING  | ransomware_detection | Telemetry submission returned status 503 on attempt 1/3
+2026-12-26 18:33:44 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:33:44 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:33:44 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_api_endpoints0
+2026-12-26 18:33:44 | WARNING  | ransomware_detection | AppException on /api/v1/monitoring/start: Monitoring service is already running. (MONITORING_ALREADY_RUNNING)
+2026-12-26 18:33:45 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:33:45 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:34:20 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:34:20 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:34:21 | WARNING  | ransomware_detection | AppException on /api/v1/monitoring/start: Monitored directory does not exist. (MONITOR_DIR_NOT_FOUND)
+2026-12-26 18:34:46 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:34:46 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:34:47 | INFO     | ransomware_detection | Monitoring started on sandbox directory: data/samples/sandbox
+2026-12-26 18:34:51 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:34:58 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:34:58 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:34:59 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:34:59 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:34:59 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:00 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:35:00 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:35:00 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:00 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:35:01 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:35:01 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:01 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:35:02 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:35:02 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:02 | WARNING  | ransomware_detection | AppException on /api/v1/events: Invalid file_path: path traversal is not allowed. (INVALID_PATH)
+2026-12-26 18:35:02 | WARNING  | ransomware_detection | AppException on /api/v1/incidents/99999: Incident 99999 not found. (INCIDENT_NOT_FOUND)
+2026-12-26 18:35:02 | WARNING  | ransomware_detection | AppException on /api/v1/alerts/99999/acknowledge: Alert 99999 not found. (ALERT_NOT_FOUND)
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:35:02 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:35:02 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:35:02 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:35:02 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_startup_shutdo0
+2026-12-26 18:35:04 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:35:04 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_missing_direct0
+2026-12-26 18:35:05 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:35:05 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:35:05 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:06 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_watchdog_detects_create_m0
+2026-12-26 18:35:08 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:35:08 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:35:08 | WARNING  | ransomware_detection | Telemetry submission returned status 503 on attempt 1/3
+2026-12-26 18:35:08 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:35:08 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:35:08 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_api_endpoints0
+2026-12-26 18:35:08 | WARNING  | ransomware_detection | AppException on /api/v1/monitoring/start: Monitoring service is already running. (MONITORING_ALREADY_RUNNING)
+2026-12-26 18:35:09 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:35:09 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:09 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:09 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:09 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:09 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:09 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:10 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:10 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:10 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:10 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:11 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:11 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:11 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:11 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:11 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:11 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:12 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:12 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:12 | WARNING  | ransomware_detection | AppException on /api/v1/events: Invalid file_path: path traversal is not allowed. (INVALID_PATH)
+2026-12-26 18:43:12 | WARNING  | ransomware_detection | AppException on /api/v1/incidents/99999: Incident 99999 not found. (INCIDENT_NOT_FOUND)
+2026-12-26 18:43:12 | WARNING  | ransomware_detection | AppException on /api/v1/alerts/99999/acknowledge: Alert 99999 not found. (ALERT_NOT_FOUND)
+2026-12-26 18:43:12 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:14 | INFO     | ransomware_detection | Trained rf-behavioural-baseline v0.1.0 on synthetic_behavioural_v1 (180 samples, accuracy=1.0000)
+2026-12-26 18:43:15 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:15 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:16 | INFO     | ransomware_detection | Trained rf-behavioural-baseline v0.1.0 on synthetic_behavioural_v1 (180 samples, accuracy=1.0000)
+2026-12-26 18:43:16 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:16 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:16 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:16 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:17 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:17 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:17 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:17 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:17 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_startup_shutdo0
+2026-12-26 18:43:18 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:43:18 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_missing_direct0
+2026-12-26 18:43:19 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:43:19 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:19 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:20 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_watchdog_detects_create_m0
+2026-12-26 18:43:22 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:43:22 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:22 | WARNING  | ransomware_detection | Telemetry submission returned status 503 on attempt 1/3
+2026-12-26 18:43:22 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:22 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:22 | INFO     | ransomware_detection | Monitoring started on sandbox directory: test_monitoring_api_endpoints0
+2026-12-26 18:43:22 | WARNING  | ransomware_detection | AppException on /api/v1/monitoring/start: Monitoring service is already running. (MONITORING_ALREADY_RUNNING)
+2026-12-26 18:43:23 | INFO     | ransomware_detection | Monitoring stopped.
+2026-12-26 18:43:23 | INFO     | ransomware_detection | Shutting down Adaptive Ransomware Detection System
+2026-12-26 18:43:50 | INFO     | ransomware_detection | Starting Adaptive Ransomware Detection System v0.1.0 (development)
+2026-12-26 18:43:50 | INFO     | ransomware_detection | SQLite database initialized at sqlite:///../data/ransomware_detection.db
+2026-12-26 18:43:52 | INFO     | ransomware_detection | Trained rf-behavioural-baseline v0.1.0 on synthetic_behavioural_v1 (360 samples, accuracy=1.0000)
+2026-12-26 18:43:52 | INFO     | ransomware_detection | Monitoring started on sandbox directory: data/samples/sandbox
+2026-12-26 18:43:57 | INFO     | ransomware_detection | Monitoring stopped.
